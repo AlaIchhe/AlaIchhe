@@ -36,6 +36,7 @@
 | [**dsh-qwenwork-connect**](https://github.com/AlaIchhe/dsh-qwenwork-connect) <br> ![stars](https://img.shields.io/github/stars/AlaIchhe/dsh-qwenwork-connect?style=flat-square&color=F5A9B8) | 千问办公（QwenWork）的 DSH 模型提供方：device flow 登录、官方网关、支持工具调用 | ![TS](https://img.shields.io/badge/-TypeScript-5BCEFA?style=flat-square&logo=typescript&logoColor=white) |
 | [**HDU-Library-Sniper**](https://github.com/AlaIchhe/HDU-Library-Sniper) <br> ![stars](https://img.shields.io/github/stars/AlaIchhe/HDU-Library-Sniper?style=flat-square&color=F5A9B8) | 杭州电子科技大学（HDU/杭电）图书馆座位预约与自动抢座脚本 | ![TS](https://img.shields.io/badge/-TypeScript-5BCEFA?style=flat-square&logo=typescript&logoColor=white) |
 | [**dsh-provider-ui**](https://github.com/AlaIchhe/dsh-provider-ui) <br> ![stars](https://img.shields.io/github/stars/AlaIchhe/dsh-provider-ui?style=flat-square&color=F5A9B8) | Decoupled, provider-agnostic React UI kit for DeepSeek Harness (DSH) model-provider plugins | ![TS](https://img.shields.io/badge/-TypeScript-5BCEFA?style=flat-square&logo=typescript&logoColor=white) |
+| [**douyin-im-bridge**](https://github.com/AlaIchhe/douyin-im-bridge) <br> ![stars](https://img.shields.io/github/stars/AlaIchhe/douyin-im-bridge?style=flat-square&color=F5A9B8) | Decoupled bidirectional Douyin IM Gateway (Hybrid Protocol Inbound + Chrome CDP Outbound) with Telegram, Discord, OneBot v11, Feishu, QQ, and Webhook adapters. | ![TS](https://img.shields.io/badge/-TypeScript-5BCEFA?style=flat-square&logo=typescript&logoColor=white) |
 
 <!-- PROJECTS:END -->
 
